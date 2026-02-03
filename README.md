@@ -14,6 +14,8 @@ Almond is a backend system that enables users to create and join small social ga
 - **Cognito**: User authentication and JWT token management
 - **AWS CDK**: Infrastructure as code
 
+<img width="1286" height="698" alt="image" src="https://github.com/user-attachments/assets/cf5b824b-3735-4495-b85f-94153b49b241" />
+
 ## Project Structure
 
 ```
